@@ -1,0 +1,54 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #2b97c2;
+    }
+
+    .card {
+      width: 200px;
+      background-color: rgba(0, 0, 0, 0.911);
+      padding: 15px;
+      margin: 50px auto;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(11, 117, 255, 0.1);
+    }
+
+    .imagem {
+      background-color: #ec1c1c54;
+      height: 140px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nome {color: aliceblue;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .descricao {
+      font-size: 14px;
+      color: rgb(228, 255, 183);
+      margin-bottom: 10px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: rgb(255, 255, 255);
+      color: rgb(0, 0, 0);
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: rgb(82, 175, 121);
+    }
